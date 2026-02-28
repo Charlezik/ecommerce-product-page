@@ -1,0 +1,266 @@
+body {
+  font-family: 'Kumbh Sans', sans-serif;
+  /*background-color: hsl(0, 0%, 95%);*/
+  margin: 0;
+  padding: 0;
+}
+/*.main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}*/
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4rem;
+  background-color: white;
+}
+.navbar .left {
+  display: flex;
+  align-items: center;
+}
+.navbar .left ul {
+  display: flex;
+  list-style: none;
+  margin-left: 2rem;
+}
+.navbar .left ul li {
+  margin-right: 1.5rem;
+}
+.navbar .left ul li a {
+  text-decoration: none;
+  color: hsl(220, 13%, 13%);
+  font-weight: 500;
+}
+.navbar .right {
+  display: flex;
+  align-items: center;
+}
+.navbar .right img {
+  margin-left: 1.5rem;
+}
+.content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 1.7rem;
+  margin-top: 1px solid gray;
+}
+
+.products {
+  flex: 1 1 300px;
+  max-width: 500px;
+}
+
+.product01 img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.thumbnails {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.thumbnails img {
+  width: 80px;
+  border-radius: 8px;
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+.thumbnails img:hover,
+.thumbnails img.active {
+  opacity: 1;
+  outline: 2px solid hsl(26, 100%, 55%);
+}
+
+.product-info {
+  flex: 1 1 300px;
+  max-width: 400px;
+}
+
+.brand {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: hsl(219, 9%, 45%);
+  font-size: 0.75rem;
+}
+
+.product-info .title {
+  margin: 0.5rem 0;
+  font-size: 2rem;
+  line-height: 1.1;
+  color: hsl(220, 13%, 13%);
+}
+
+.product-info .description {
+  color: hsl(219, 9%, 45%);
+  line-height: 1.5;
+}
+
+.pricing {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-left: 0;
+}
+
+.current-price .amount {
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.discount {
+  background-color: black;
+  color: white;
+  padding: 2px 6px;
+  
+}
+
+.original-price {
+  color: hsl(220, 14%, 75%);
+  text-decoration: line-through;
+  font-size: 0.875rem;
+}
+
+.purchase {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.quantity-selector {
+  display: flex;
+  align-items: center;
+  background: hsl(0, 0%, 98%);
+  border-radius: 8px;
+}
+
+.quantity-selector button {
+  border: none;
+  background: none;
+  font-size: 1.25rem;
+  padding: 0.5rem;
+  cursor: pointer;
+}
+
+.quantity-selector .quantity {
+  width: 2rem;
+  text-align: center;
+}
+
+.add-to-cart {
+  flex: 1;
+  background-color: hsl(26, 100%, 55%);
+  color: white;
+  border: none;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.product01{
+    max-width: 400px;
+}
+.content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 2rem;
+  background-color: white;
+}
+
+.product-info {
+  max-width: 400px;
+}
+
+.product-info .brand {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: hsl(26, 100%, 55%);
+  font-size: .75rem;
+}
+
+.product-info .title {
+  margin: .5rem 0;
+  font-size: 2rem;
+  line-height: 1.1;
+  color: hsl(220, 13%, 13%);
+}
+
+.pricing {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 1rem 0;
+}
+
+.current-price .amount {
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.current-price .discount {
+  background-color: hsl(25, 100%, 94%);
+  color: hsl(26, 100%, 55%);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: .875rem;
+  margin-left: .5rem;
+}
+
+.original-price {
+  color: hsl(220, 14%, 75%);
+  text-decoration: line-through;
+  font-size: .875rem;
+}
+
+.purchase {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.quantity-selector {
+  display: flex;
+  align-items: center;
+  background: hsl(0, 0%, 98%);
+  border-radius: 8px;
+}
+
+.quantity-selector button {
+  border: none;
+  background: none;
+  font-size: 1.25rem;
+  padding: .5rem;
+  cursor: pointer;
+}
+
+.quantity-selector .quantity {
+  width: 2rem;
+  text-align: center;
+}
+
+.add-to-cart {
+  flex: 1;
+  background-color: hsl(26, 100%, 55%);
+  color: black;
+  border: none;
+  padding: .75rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .content {
+    flex-direction: column;
+    align-items: center;
+  }
+  .products, .product-info {
+    max-width: 100%;
+  }
+}
